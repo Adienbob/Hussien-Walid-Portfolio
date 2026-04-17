@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
 
 :root {
   --black: #151515;
@@ -10,15 +9,37 @@
   --white: #ffffff;
 }
 
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 body {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-display: swap;
 }
 
 h1, h1 span {
   @apply font-bold text-(--white) text-[40px] leading-10 tracking-[-1.14px] md:text-[72px] md:leading-18 md:tracking-[-2.05px] lg:text-[88px] lg:leading-[88px] lg:tracking-[-2.5px]
 }
 
-h2 {
+h2:not(.semantic-only) {
   @apply font-bold text-(--white) text-[40px] leading-10 tracking-[-1.14px] md:text-5xl md:leading-14 md:tracking-[-1.5px]
 }
 
