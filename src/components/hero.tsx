@@ -20,7 +20,7 @@ function Hero() {
    return(
       <>
          <section className="flex flex-col items-center mb-20 md:mb-15 md:text-left md:items-start w-full">
-            <img className="absolute w-132.5 h-32.25 top-[17.5%] left-[-265px] md:top-[86px]" src="/circles26.png" alt="" />
+            <img className="absolute top-[17.5%] left-[-265px] md:top-[86px]" width={"530"} height={"129"} src="/circles26.png" alt="" />
             <div className="bg-[linear-gradient(180deg,transparent_0%,#242424_100%)] mask-[linear-gradient(to_bottom,black_90%,transparent)] md:absolute md:-right-[30px] md:top-0">
                <img className="mt-10 grayscale-100 mask-[linear-gradient(to_bottom,black_80%,transparent)] md:mt-0" src="/public/me.png" alt="" />
             </div>

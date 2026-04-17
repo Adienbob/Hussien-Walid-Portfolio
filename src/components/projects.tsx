@@ -12,7 +12,7 @@ function Project({img, viewProject, viewCode, name, tech}: ProjectTypes) {
    return(
       <article className="text-left [&_a]:leading-6.5 [&_a]:font-bold [&_a]:tracking-[2.29px]">
          <div className="mb-5">
-            <img className="md:w-86.25 md:h-63.25 lg:w-full lg:h-[400px]" src={img} alt="" />
+            <img className="md:w-86.25 md:h-63.25 lg:w-full lg:h-[400px] lg:object-cover" src={img} alt="" />
             <div className="hidden">
                <a href={viewProject} className="relative before:absolute before:bottom-0 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW PROJECT</a>
                <a href={viewCode} className="relative before:absolute before:bottom-0 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW CODE</a>
@@ -20,8 +20,8 @@ function Project({img, viewProject, viewCode, name, tech}: ProjectTypes) {
          </div>
          <h3 className="text-2xl leading-8 font-bold mb-1.75">{name}</h3>
          <div className="flex gap-5">
-            {tech.map((element) => (
-               <p>{element}</p>
+            {tech.map((element, index) => (
+               <p key={index}>{element}</p>
             ))}
          </div>
          <div className="mt-5 mb-2.5 flex gap-7.5 ">
