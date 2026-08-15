@@ -25,8 +25,8 @@ function Project({img, viewProject, viewCode, name, tech}: ProjectTypes) {
             ))}
          </div>
          <div className="mt-5 mb-2.5 flex gap-7.5 ">
-            <a className="relative before:absolute before:-bottom-2.5 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW PROJECT</a>
-            <a className="relative before:absolute before:-bottom-2.5 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW CODE</a>
+            <a href={viewProject} className="relative before:absolute before:-bottom-2.5 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW PROJECT</a>
+            <a href={viewCode} className="relative before:absolute before:-bottom-2.5 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">VIEW CODE</a>
          </div>
       </article>
    )
@@ -41,6 +41,7 @@ function Projects() {
             <a className="relative before:absolute before:-bottom-2.5 before:left-0 before:w-full before:h-0.5 before:bg-(--green)">CONTACT ME</a>
          </div>
          <div className="grid gap-10 md:grid-cols-2 md:gap-y-15 md:gap-x-5.5">
+            <Project img="/projects/syncro.webp" viewProject="https://syncro-kanban.org/" viewCode="https://github.com/Adienbob/Syncro" name="Syncro" tech={["TypeScript", "Next", "Tailwind", "Clerk", "Supabase", "PostgreSQL" ]} />
             <Project img="/projects/dashboard.webp" viewProject="https://horizon-dashboard-clone.netlify.app/" viewCode="https://github.com/Adienbob/Horizon-Dashboard" name="Horizon Dashboard" tech={["TypeScript", "Next", "Tailwind", ]} />
             <Project img="/projects/audiophile.webp" viewProject="https://audiophile-e-commerce-zeta.vercel.app/" viewCode="https://github.com/Adienbob/Audiophile-E-Commerce" name="Audiophile E-Commerce" tech={["TypeScript", "Next", "SASS"]} />
             <Project img="/projects/clipboard.webp" viewProject="https://adienbob.github.io/Clipboard-Landing-Page/" viewCode="https://github.com/Adienbob/Clipboard-Landing-Page" name="Clipboard Landing Page" tech={["HTML", "CSS"]} />

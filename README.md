@@ -1,73 +1,114 @@
-# React + TypeScript + Vite
+# Hussien Walid - Frontend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website showcasing the work and skills of **Hussien Walid**, a frontend developer based in Egypt.
 
-Currently, two official plugins are available:
+## 🎯 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This is a professional portfolio built with cutting-edge web technologies to showcase frontend development projects, skills, and provide contact information. The site features a clean, dark-themed design with green accents and smooth responsive layouts across all device sizes.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** (v19.2.4) - UI library
+- **TypeScript** - Type-safe JavaScript
+- **Vite** (v8.0.1) - Fast build tool and dev server
+- **Tailwind CSS** (v4.2.2) - Utility-first CSS framework
+- **PostCSS** - CSS transformations
+- **ESLint** - Code quality and linting
 
-## Expanding the ESLint configuration
+## 📦 Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Components
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1. **Header**
+   - Branding with "HussienWalid" name
+   - Navigation with social media links
+   - Links to GitHub, Frontend Mentor, and LinkedIn profiles
+   - Responsive layout (absolute positioning on mobile, flex layout on desktop)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+2. **Hero Section**
+   - Welcome message and introduction
+   - Professional photo with gradient overlay
+   - Skills grid showcasing:
+     - HTML (2 years)
+     - CSS (2 years)
+     - JavaScript (2 years)
+     - TypeScript (1 year)
+     - React (1 year)
+     - Next.js (1 year)
+     - SASS (1 year)
+     - Tailwind CSS (6 months)
+   - Call-to-action button to contact
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3. **Projects Section**
+   - Showcase of 5+ completed projects:
+     - **Horizon Dashboard** - Dashboard clone
+     - **Audiophile E-Commerce** - E-commerce platform
+     - **Clipboard Landing Page** - Landing page
+     - **Product List with Cart** - Shopping cart UI
+     - **Browser Extension Manager UI** - UI implementation
+   - Each project includes:
+     - Project image
+     - Project name
+     - Technologies used
+     - Links to live demo and source code
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+4. **Contact Section**
+   - Contact form with:
+     - Name input
+     - Email input
+     - Message textarea
+     - Submit button
+   - Contact introduction text
+   - Footer with branding and social media links
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🎨 Design System
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Color Palette
+- **Black**: `#151515` - Primary background
+- **Dark Grey**: `#242424` - Secondary background
+- **Green**: `#4EE1A0` - Accent color (highlights and hover states)
+- **Grey**: `#D9D9D9` - Body text
+- **Border Grey**: `#979797` - Borders
+- **White**: `#FFFFFF` - Headings and main text
+
+### Typography
+- **Font Family**: Space Grotesk (custom web font)
+- **Font Weights**: 400 (Regular), 500 (Medium), 700 (Bold)
+- **Responsive Font Sizes**: 
+  - H1: 40px (mobile) → 72px (tablet) → 88px (desktop)
+  - H2: 40px (mobile) → 48px (tablet/desktop)
+  - P: 16px (mobile) → 18px (tablet/desktop)
+
+### Responsive Breakpoints
+- **Mobile**: Default styles
+- **Tablet (md)**: 768px+
+- **Desktop (lg)**: 1024px+
+- **Large Desktop (xl)**: 1280px+
+
+## 📱 Responsive Design
+
+The portfolio is fully responsive with optimized layouts for:
+- Mobile phones
+- Tablets
+- Desktop displays
+- Large desktop screens
+
+Uses Tailwind CSS responsive prefixes (md:, lg:, xl:) for breakpoint-specific styling.
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18+)
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/Adienbob/Hussien-Walid-Portfolio.git
+
+# Navigate to project directory
+cd Hussien-Walid-Portfolio
+
+# Install dependencies
+npm install

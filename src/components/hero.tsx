@@ -21,8 +21,8 @@ function Hero() {
       <>
          <section className="flex flex-col items-center mb-20 md:mb-15 md:text-left md:items-start w-full">
             <img className="absolute top-[17.5%] left-[-265px] md:top-[86px]" width={"530"} height={"129"} fetchPriority="high" src="/circles26.png" alt="" />
-            <div className="bg-[linear-gradient(180deg,transparent_0%,#242424_100%)] mask-[linear-gradient(to_bottom,black_90%,transparent)] md:absolute md:-right-[30px] md:top-0">
-               <img className="mt-10 grayscale-100 mask-[linear-gradient(to_bottom,black_80%,transparent)] md:mt-0" fetchPriority="high"   loading="eager" src="/me.png"  alt="" />
+            <div className="bg-[linear-gradient(180deg,transparent_0%,#242424_100%)] mask-[linear-gradient(to_bottom,black_90%,transparent)] md:absolute md:right-0 lg:right-[60px] xl:right-[165px] md:top-0">
+               <img className="mt-10 grayscale-100 mask-[linear-gradient(to_bottom,black_80%,transparent)] md:mt-0 xl:not-[]:w-[400px] xl:h-[600px]" fetchPriority="high"   loading="eager" src="/me.png"  alt="" />
             </div>
             <div className="md:whitespace-pre-line md:z-20">
                <h1 className="heading-xl mt-10 md:mt-22.5 mb-[71px] lg:mb-11.25">
